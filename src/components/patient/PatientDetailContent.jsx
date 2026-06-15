@@ -42,7 +42,7 @@ const PatientDetailContent = ({ patientId }) => {
       setHistory(dataPoints);
     } catch (e) {
       console.error("Fetch patient history failed", e);
-    } finally:
+    } finally {
       setIsLoadingHistory(false);
     }
   };

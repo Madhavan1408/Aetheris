@@ -1,0 +1,33 @@
+# Python virtual environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Databases
+*.db
+*.sqlite3
+
+# Node modules and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables (sensitive info)
+.env
+.env.production
+.env.development
+.env.staging
+
+# IDE config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
